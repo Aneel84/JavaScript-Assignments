@@ -1,0 +1,16 @@
+var a=5;
+var b=6;
+var sum=a+b;
+var sub=a-b;
+var mul=a*b;
+var div=a/b;
+document.write("the sum of 5 and 6 is :" +sum+"<br>");
+document.write("the sub of 5 and 6 is :" +sub+"<br>");
+document.write("the mul of 5 and 6 is :" +mul+"<br>");
+document.write("the div of 5 and 6 is :" +div+"<br>");
+var c=3;
+document.write("the initial value of c is :" + c +"<br>");
+c++;
+document.write("the increment value of c is:" +c+"<br>");
+c=c+7;
+document.write("the value of c after addition of 7 is :"+c);
